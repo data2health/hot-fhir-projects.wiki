@@ -4,3 +4,4 @@ Welcome to the hot-fhir-projects wiki!
 * [[Servers and Server Software|Servers]]
 * [[Portals|Portals]]
 * [[Authoring Tools|Authoring]]
+* [[Terminology Questions|Questions]]
