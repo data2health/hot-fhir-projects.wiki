@@ -5,3 +5,4 @@ Welcome to the hot-fhir-projects wiki!
 * [[Portals|Portals]]
 * [[Authoring Tools|Authoring]]
 * [[Terminology Questions|Questions]]
+* [[Other Tools and Resources|Other tools]]
