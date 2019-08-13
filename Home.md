@@ -6,3 +6,4 @@ Welcome to the hot-fhir-projects wiki!
 * [[Authoring Tools|Authoring]]
 * [[Terminology Questions|Questions]]
 * [[Other Tools and Resources|Other tools]]
+* [[FHIRCat|FHIRCat]]
